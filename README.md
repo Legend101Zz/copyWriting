@@ -17,3 +17,7 @@
 ### 2023-01-27
 - Land the input validation so a stale cache cannot outlive its source.
 - Correct the test fixture so the error survives the round trip instead of being flattened.
+
+### 2023-01-30
+- Extract the retry ladder so the error survives the round trip instead of being flattened.
+- Extend the build step so a stale cache cannot outlive its source.
