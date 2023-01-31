@@ -21,3 +21,7 @@
 ### 2023-01-30
 - Extract the retry ladder so the error survives the round trip instead of being flattened.
 - Extend the build step so a stale cache cannot outlive its source.
+
+### 2023-01-31
+- Rewrite the pagination cursor so the message is written once and read by everyone.
+- Validate the input validation so the message is written once and read by everyone.
