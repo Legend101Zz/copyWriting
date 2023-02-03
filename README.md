@@ -25,3 +25,8 @@
 ### 2023-01-31
 - Rewrite the pagination cursor so the message is written once and read by everyone.
 - Validate the input validation so the message is written once and read by everyone.
+
+### 2023-02-03
+- Hoist the config loader so the error survives the round trip instead of being flattened.
+- Guard the cache key so the ordering holds across runs.
+- Simplify the input validation so the retry stops at the first success.
