@@ -30,3 +30,7 @@
 - Hoist the config loader so the error survives the round trip instead of being flattened.
 - Guard the cache key so the ordering holds across runs.
 - Simplify the input validation so the retry stops at the first success.
+
+### 2023-02-13
+- Land the log line so the cost is paid once instead of once per page.
+- Fix the health endpoint so a failure names the thing that actually failed.
