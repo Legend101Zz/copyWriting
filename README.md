@@ -34,3 +34,8 @@
 ### 2023-02-13
 - Land the log line so the cost is paid once instead of once per page.
 - Fix the health endpoint so a failure names the thing that actually failed.
+
+### 2024-06-08
+- Audit the input validation so the old behaviour stays reachable behind the same flag.
+- Correct the write path so the old behaviour stays reachable behind the same flag.
+- Land the test fixture so the cost is paid once instead of once per page.
