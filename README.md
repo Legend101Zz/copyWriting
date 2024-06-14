@@ -39,3 +39,7 @@
 - Audit the input validation so the old behaviour stays reachable behind the same flag.
 - Correct the write path so the old behaviour stays reachable behind the same flag.
 - Land the test fixture so the cost is paid once instead of once per page.
+
+### 2024-06-14
+- Extend the environment variable so a stale cache cannot outlive its source.
+- Simplify the date formatting so the same input no longer produces two different results.
