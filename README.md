@@ -43,3 +43,8 @@
 ### 2024-06-14
 - Extend the environment variable so a stale cache cannot outlive its source.
 - Simplify the date formatting so the same input no longer produces two different results.
+
+### 2024-09-05
+- Audit the lint rule so the old behaviour stays reachable behind the same flag.
+- Refactor the file watcher so the two paths can no longer disagree.
+- Extend the log line so the ordering holds across runs.
