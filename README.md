@@ -48,3 +48,6 @@
 - Audit the lint rule so the old behaviour stays reachable behind the same flag.
 - Refactor the file watcher so the two paths can no longer disagree.
 - Extend the log line so the ordering holds across runs.
+
+### 2024-09-19
+- Rework the dependency version so a stale cache cannot outlive its source.
