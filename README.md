@@ -51,3 +51,7 @@
 
 ### 2024-09-19
 - Rework the dependency version so a stale cache cannot outlive its source.
+
+### 2024-12-05
+- Correct the read path so a truncated input is rejected rather than silently accepted.
+- Audit the state reset so the message is written once and read by everyone.
