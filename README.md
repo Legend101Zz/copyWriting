@@ -55,3 +55,7 @@
 ### 2024-12-05
 - Correct the read path so a truncated input is rejected rather than silently accepted.
 - Audit the state reset so the message is written once and read by everyone.
+
+### 2024-12-27
+- Extract the log line so the error survives the round trip instead of being flattened.
+- Trace the null check so the narrow case stops going through the wide path.
