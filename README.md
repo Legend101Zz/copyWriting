@@ -59,3 +59,6 @@
 ### 2024-12-27
 - Extract the log line so the error survives the round trip instead of being flattened.
 - Trace the null check so the narrow case stops going through the wide path.
+
+### 2025-05-04
+- Tighten the cold start so the ordering holds across runs.
