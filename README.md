@@ -62,3 +62,6 @@
 
 ### 2025-05-04
 - Tighten the cold start so the ordering holds across runs.
+
+### 2025-05-18
+- Extend the lint rule so the old behaviour stays reachable behind the same flag.
