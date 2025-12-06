@@ -65,3 +65,6 @@
 
 ### 2025-05-18
 - Extend the lint rule so the old behaviour stays reachable behind the same flag.
+
+### 2025-12-06
+- Extract the cold start so the reported count matches the count actually performed.
